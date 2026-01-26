@@ -14,3 +14,15 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+👋 Hey, I'm Ritesh Dangre
+🚀 Cloud | DevOps | Kubernetes | Terraform | Tech Enthusiast
+
+🔥 About Me
+💻 DevOps Engineer with hands-on experience in AWS, Terraform, and Kubernetes
+⚙️ Skilled in CI/CD automation using Jenkins, Shell, and Python
+🛠️ Built secure, scalable cloud and edge infrastructure using IaC practices
+📦 Passionate about containerization, automation, and cloud-native tools
+🔍 Strong in debugging, system monitoring, and infrastructure optimization
+⚡ Tech Stack
+
+
